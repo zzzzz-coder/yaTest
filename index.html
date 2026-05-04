@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Шахматный турнир</title>
+	<link rel="stylesheet" type="text/css" href="css/fonts.css">
+	<link rel="stylesheet" type="text/css" href="css/styles.css">
+	<script src="js/script.js" defer></script>
+</head>
+<body>
+	<header class="header">
+        <div class="header__main">
+            <div class="header__positioner">
+                <div class="header__logo_container">
+                    <picture>
+                        <source srcset="img/logoM.webp" media="(max-width: 500px)" type="image/webp">
+                        <source srcset="img/logoM.png" media="(max-width: 500px)">
+                        <source srcset="img/logo.webp" type="image/webp">
+                        <img src="img/logo.png" alt="Логотип Клуба четырёх коней">
+                    </picture>
+                </div>
+                <div class="header__content">
+                    <h1 class="header__head">
+                        <span class="header__head_text header__head_text__left">Превратите 
+                            <span class="header__head_text__left_poor">уездный </span>
+                            <span class="header__head_text__left_city">город</span></span>
+                        <span class="header__head_text header__head_text__center">в столицу</span>
+                        <span class="header__head_text header__head_text__right">земного шара</span>
+                    </h1>
+                    <a class="header__rools">Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам</a>
+                    <div class="header__buttons_container">
+                        <a href="#chess_suppot">
+                            <button class="header__button header__button_maintain">Поддержать шахматную мысль</button>
+                        </a>
+                        <a href="#chess_about">
+                            <button class="header__button header__button_details">Подробнее о турнире</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slogans_lent">
+            
+        </div>
+	</header>
+	<main>
+		<section class="maintain" id="maintain">
+            <div class="maintain__positioner">
+                <div class="maintain__head_container" id="chess_suppot">
+                    <div class="maintain__flexible_text_container">
+                        <picture class="maintain__chees_players_picture">
+                            <source srcset="img/many_chees_playersM.webp" media="(max-width: 500px)" type="image/webp">
+                            <source srcset="img/many_chees_playersM.png" media="(max-width: 500px)">
+                            <source srcset="img/many_chees_players.webp" type="image/webp">
+                            <img class="maintain__chees_players_img" src="img/many_chees_players.png" alt="Игра в шахматы">
+                        </picture>
+                        <h2 class="maintain__head">
+                            Чтобы поддержать Международный васюкинский турнир
+                        </h2>
+                        <p class="maintain__head_subtext">
+                            посетите лекцию на тему:
+                            <span class="red">«Плодотворная дебютная идея»</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="maintain__data_block" id="chess_about">
+                    <picture class="maintain__chees_mark_picture">
+                        <source srcset="img/chees_mark.webp" type="image/webp">
+                        <img class="maintain__chees_mark_img" src="img/chees_mark.png" alt="Плакат игры в шахматы">
+                    </picture>
+                    <div class="maintain__data_container">
+                        <p class="maintain__data_head">и Сеанс <span class="red">одновременной игры 
+                            <span  class="maintain__data_head_middle_line">в шахматы на 160 досках</span>
+                        </span> 
+                        <span  class="maintain__data_head_low_line">гроссмейстера О. Бендера</p></span>
+                        <ul class="maintain__datasheet">
+                            <li class="maintain__datasheet_elem">
+                                <div class="maintain__datasheet_data_container">
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_name">Место проведения:</p>
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_vol">Клуб «Картонажник»</p>
+                                </div>
+                            </li>
+                            <li class="maintain__datasheet_elem">
+                                <div class="maintain__datasheet_data_container">
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_name">Дата и время мероприятия:</p>
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_vol">22 июня 1927 г. в 18:00</p>
+                                </div>
+                            </li>
+                            <li class="maintain__datasheet_elem">
+                                <div class="maintain__datasheet_data_container">
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_name">Стоимость входных билетов:</p>
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_vol">20 коп.</p>
+                                </div>
+                            </li>
+                            <li class="maintain__datasheet_elem">
+                                <div class="maintain__datasheet_data_container">
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_name">Плата за игру:</p>
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_vol">50 коп.</p>
+                                </div>
+                            </li>
+                            <li class="maintain__datasheet_elem">
+                                <div class="maintain__datasheet_data_container">
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_name">Взнос на телеграммы:</p>
+                                    <p class="maintain__datasheet__data maintain__datasheet__data_vol"><span class="crossed_red">100 руб.</span> 21 руб. 16 коп.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="" class="maintain__datasheet__question_link">По всем вопросам обращаться в администрацию к К. Михельсону</a>
+                    </div>
+                </div>
+            </div>
+		</section>
+		<section class="details">
+            <div class="details_positioner">
+                <div class="details__head_container">
+                    <h2 class="details__head">Этапы преображения Васюков</h2>
+                    <p href="" class="details__underhead">Будущие источники обогащения васюкинцев</p>
+                </div>
+                <picture>
+                    <source srcset="img/planeM.webp" media="(max-width: 500px)" type="image/webp">
+                    <source srcset="img/planeM.png" media="(max-width: 500px)">
+                    <source srcset="img/plane.webp" type="image/webp">
+                    <img class="details__transformation_table__plane_img" src="img/plane.png" alt="Самолёт">
+                </picture>
+                <div class="details__transformation_layout_container">
+                    <div class="details__transformation_layout">
+                        <div class="details__transformation_group details__transformation_group--12">
+                            <div class="details__transformation_step details__transformation_step--1">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">1</p>
+                                    <p class="details__transformation_step__text">
+                                        Строительство железнодорожной магистрали Москва-Васюки
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="details__transformation_step details__transformation_step--2">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">2</p>
+                                    <p class="details__transformation_step__text">
+                                        Открытие фешенебельной гостиницы «Проходная пешка» и других небоскрёбов
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="details__transformation_group details__transformation_group--3">
+                            <div class="details__transformation_step details__transformation_step--3">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">3</p>
+                                    <p class="details__transformation_step__text">
+                                        Поднятие сельского хозяйства в радиусе на&nbsp;тысячу километров: производство овощей, фруктов, икры, шоколадных конфет
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="details__transformation_group details__transformation_group--45">
+                            <div class="details__transformation_step details__transformation_step--4">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">4</p>
+                                    <p class="details__transformation_step__text">
+                                        Строительство дворца для&nbsp;турнира
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="details__transformation_step details__transformation_step--5">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">5</p>
+                                    <p class="details__transformation_step__text">
+                                        Размещение гаражей для&nbsp;гостевого автотранспорта
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="details__transformation_group details__transformation_group--6">
+                            <div class="details__transformation_step details__transformation_step--6">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">6</p>
+                                    <p class="details__transformation_step__text">
+                                        Постройка сверхмощной радиостанции для передачи всему миру сенсационных результатов
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="details__transformation_group details__transformation_group--7">
+                            <div class="details__transformation_step details__transformation_step--7">
+                                <div class="details__transformation_step__container">
+                                    <p class="details__transformation_step__num">7</p>
+                                    <p class="details__transformation_step__text details__transformation_step__text_limit">
+                                        Создание аэропорта «Большие Васюки» с регулярным отправлением почтовых самолётов и дирижаблей во все концы света, включая Лос-Анжелос и Мельбурн
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="details__scroll_controllers">
+                    <button class="details__scroll_controllers__button details__scroll_controllers__button_left">
+                        <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                            <path d="M9.87572 18.3373L1.41419 9.87574L9.87572 1.41421" stroke="white" stroke-width="2" stroke-linecap="square"/>
+                        </svg>
+                    </button>
+                    <div class="details__scroll_controllers__lists_nums"></div>
+                    <button class="details__scroll_controllers__button details__scroll_controllers__button_right">
+                        <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                            <path d="M1.4142 1.41421L9.87573 9.87575L1.41419 18.3373" stroke="white" stroke-width="2" stroke-linecap="square"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+		</section>
+        <section class="players" id="players">
+            <div class="players_position">
+                <h2 class="players__head">Участники турнира</h2>
+                <div class="players_slider">
+                    <div class="players__slider_lent">
+                        <div class="players__slider_lent__player_data">
+                            <picture>
+                                <source srcset="img/default_playerM.webp" media="(max-width: 500px)" type="image/webp">
+                                <source srcset="img/default_playerM.png" media="(max-width: 500px)">
+                                <source srcset="img/default_player.webp" type="image/webp">
+                                <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Хозе-Рауль Капабланка">
+                            </picture>
+                            <p class="players__slider_lent__player_name">Хозе-Рауль Капабланка</p>
+                            <p class="players__slider_lent__player_title">Чемпион мира по шахматам</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                        <div class="players__slider_lent__player_data">
+                            <picture>
+                                <source srcset="img/default_playerM.webp" media="(max-width: 500px)" type="image/webp">
+                                <source srcset="img/default_playerM.png" media="(max-width: 500px)">
+                                <source srcset="img/default_player.webp" type="image/webp">
+                                <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Эммануил Ласкер">
+                            </picture>
+                            <p class="players__slider_lent__player_name">Эммануил Ласкер</p>
+                            <p class="players__slider_lent__player_title">Чемпион мира по шахматам</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                        <div class="players__slider_lent__player_data">
+                            <picture>
+                                <source srcset="img/default_playerM.webp" media="(max-width: 500px)" type="image/webp">
+                                <source srcset="img/default_playerM.png" media="(max-width: 500px)">
+                                <source srcset="img/default_player.webp" type="image/webp">
+                                <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Александр Алехин">
+                            </picture>
+                            <p class="players__slider_lent__player_name">Александр Алехин</p>
+                            <p class="players__slider_lent__player_title">Чемпион мира по шахматам</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                        <div class="players__slider_lent__player_data">
+                            <picture>
+                                <source srcset="img/default_playerM.webp" media="(max-width: 500px)" type="image/webp">
+                                <source srcset="img/default_playerM.png" media="(max-width: 500px)">
+                                <source srcset="img/default_player.webp" type="image/webp">
+                                <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Арон Нимцович">
+                            </picture>
+                            <p class="players__slider_lent__player_name">Арон Нимцович</p>
+                            <p class="players__slider_lent__player_title">Чемпион мира по шахматам</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                        <div class="players__slider_lent__player_data">
+                            <picture>
+                                <source srcset="img/default_playerM.webp" media="(max-width: 500px)" type="image/webp">
+                                <source srcset="img/default_playerM.png" media="(max-width: 500px)">
+                                <source srcset="img/default_player.webp" type="image/webp">
+                                <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Рихард Рети">
+                            </picture>
+                            <p class="players__slider_lent__player_name">Рихард Рети</p>
+                            <p class="players__slider_lent__player_title">Чемпион мира по шахматам</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                        <div class="players__slider_lent__player_data">
+                            <img class="players__slider_lent__player_img" src="img/default_player.png" alt="Остап Бендер">
+                            <p class="players__slider_lent__player_name">Остап Бендер</p>
+                            <p class="players__slider_lent__player_title">Гроссмейстер</p>
+                            <a class="players__slider_lent__player_details_button" href="">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="players__scroll_controllers">
+                    <button class="players__scroll_controllers__button players__scroll_controllers__button_left">
+                        <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                            <path d="M9.87572 18.3373L1.41419 9.87574L9.87572 1.41421" stroke="white" stroke-width="2" stroke-linecap="square"/>
+                        </svg>
+                    </button>
+                    <p class="players__scroll_controllers__lists_nums">
+                        <span class="players__scroll_controllers__viev_list">3</span>
+                        <span class="players__scroll_controllers__total_list">/</span>
+                        <span class="players__scroll_controllers__total_list">6</span>
+                    </p>
+                    <button class="players__scroll_controllers__button players__scroll_controllers__button_right">
+                        <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                            <path d="M1.4142 1.41421L9.87573 9.87575L1.41419 18.3373" stroke="white" stroke-width="2" stroke-linecap="square"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+		</section>
+	</main>
+	<footer class="footer">
+        <div class="slogans_lent">
+        </div>
+        <div class="footer__content_conteiner">
+            <p class="footer__content">
+                Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».
+            </p>
+        </div>
+	</footer>
+</body>
+</html>
